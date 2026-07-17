@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kento's Digital Portfolio | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Kento's Digital Portfolio</h1>
+    <p>Information Systems Engineering Final Assignment</p>
+  </header>
+
+  <nav class="navbar" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a class="active" href="portfolio.html">Portfolio</a>
+    <a href="trivia.html">Trivia</a>
+  </nav>
+
+  <div class="page-grid">
+    <aside class="sidebar left-sidebar">
+      <h2>Useful Study Links</h2>
+      <ul>
+        <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+        <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a></li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://codepen.io/" target="_blank" rel="noopener noreferrer">CodePen</a></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <p class="eyebrow">MY WORK</p>
+      <h2>Portfolio</h2>
+      <p>This table summarizes some of my academic and digital projects.</p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>No.</th>
+              <th>Name</th>
+              <th>Description</th>
+              <th>Technology</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>YouTube Content Project</td>
+              <td>Planned and managed short-form digital content for a large online audience.</td>
+              <td>Content Analytics</td>
+              <td>2024–2026</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Search System Exercises</td>
+              <td>Implemented indexing, vector-space retrieval, and cosine similarity.</td>
+              <td>Python</td>
+              <td>2025</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Meeting Room UI</td>
+              <td>Designed a mobile-friendly interface for reserving university rooms.</td>
+              <td>UI/UX, HTML, CSS</td>
+              <td>2025</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Five-Hand Game App</td>
+              <td>Built a real-time game and chat application as a web development project.</td>
+              <td>JavaScript, React</td>
+              <td>2025</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Machine Learning Analysis</td>
+              <td>Applied PCA, SVM, and cross-validation to a classification dataset.</td>
+              <td>Python, scikit-learn</td>
+              <td>2025</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+    <aside class="sidebar right-sidebar">
+      <h2>Contact Me</h2>
+      <form class="contact-form" novalidate>
+        <label for="portfolio-name">Name</label>
+        <input id="portfolio-name" name="name" type="text" required>
+
+        <label for="portfolio-email">Email</label>
+        <input id="portfolio-email" name="email" type="email" required>
+
+        <label for="portfolio-message">Message</label>
+        <textarea id="portfolio-message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send</button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>Created: July 2026</p>
+    <p>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      ·
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

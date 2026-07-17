@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" role="img" aria-labelledby="title desc">
+  <title id="title">Student web development illustration</title>
+  <desc id="desc">A simple illustration of a laptop, code symbols, and study materials.</desc>
+  <rect width="500" height="400" rx="32" fill="#dce9f5"/>
+  <circle cx="410" cy="80" r="36" fill="#ffffff" opacity="0.8"/>
+  <rect x="80" y="100" width="340" height="210" rx="18" fill="#244a73"/>
+  <rect x="100" y="120" width="300" height="170" rx="10" fill="#ffffff"/>
+  <text x="145" y="205" font-size="48" font-family="Arial" fill="#244a73">&lt;/&gt;</text>
+  <rect x="55" y="310" width="390" height="24" rx="12" fill="#17324f"/>
+  <rect x="300" y="55" width="90" height="25" rx="8" fill="#ffffff"/>
+  <rect x="315" y="70" width="75" height="25" rx="8" fill="#ffffff" opacity="0.75"/>
+  <circle cx="110" cy="65" r="14" fill="#244a73"/>
+  <circle cx="150" cy="65" r="14" fill="#244a73" opacity="0.7"/>
+  <circle cx="190" cy="65" r="14" fill="#244a73" opacity="0.45"/>
+</svg>

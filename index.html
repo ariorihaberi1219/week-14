@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kento's Digital Portfolio | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Kento's Digital Portfolio</h1>
+    <p>Information Systems Engineering Final Assignment</p>
+  </header>
+
+  <nav class="navbar" aria-label="Main navigation">
+    <a class="active" href="index.html">Home</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="trivia.html">Trivia</a>
+  </nav>
+
+  <div class="page-grid">
+    <aside class="sidebar left-sidebar">
+      <h2>Useful Study Links</h2>
+      <ul>
+        <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+        <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a></li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://codepen.io/" target="_blank" rel="noopener noreferrer">CodePen</a></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">WELCOME</p>
+          <h2>About Me</h2>
+          <p>
+            I am an Information Science and Engineering student at Ritsumeikan University.
+            I am interested in web development, data analysis, machine learning, and digital media.
+          </p>
+          <p>
+            My goal is to build useful digital services by combining technology with an understanding
+            of user behavior. In my free time, I enjoy strength training, music, and creating online content.
+          </p>
+          <a class="button-link" href="portfolio.html">View My Portfolio</a>
+        </div>
+        <img src="profile-illustration.svg" alt="Illustration of a student working on web development">
+      </section>
+
+      <section class="info-cards">
+        <article class="card">
+          <h3>Technology</h3>
+          <p>HTML, CSS, JavaScript, Python, and machine learning.</p>
+        </article>
+        <article class="card">
+          <h3>University Goal</h3>
+          <p>To create systems that are both technically useful and easy for people to use.</p>
+        </article>
+        <article class="card">
+          <h3>Hobbies</h3>
+          <p>Strength training, music, social media, and exploring new ideas.</p>
+        </article>
+      </section>
+    </main>
+
+    <aside class="sidebar right-sidebar">
+      <h2>Contact Me</h2>
+      <form class="contact-form" novalidate>
+        <label for="home-name">Name</label>
+        <input id="home-name" name="name" type="text" required>
+
+        <label for="home-email">Email</label>
+        <input id="home-email" name="email" type="email" required>
+
+        <label for="home-message">Message</label>
+        <textarea id="home-message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send</button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>Created: July 2026</p>
+    <p>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      ·
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

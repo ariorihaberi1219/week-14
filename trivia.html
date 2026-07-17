@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kento's Digital Portfolio | Trivia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Kento's Digital Portfolio</h1>
+    <p>Information Systems Engineering Final Assignment</p>
+  </header>
+
+  <nav class="navbar" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a class="active" href="trivia.html">Trivia</a>
+  </nav>
+
+  <div class="page-grid">
+    <aside class="sidebar left-sidebar">
+      <h2>Useful Study Links</h2>
+      <ul>
+        <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+        <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a></li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://codepen.io/" target="_blank" rel="noopener noreferrer">CodePen</a></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <p class="eyebrow">JAVASCRIPT ACTIVITY</p>
+      <h2>BMI Trivia Calculator</h2>
+      <p>
+        Enter your height and weight. The program will calculate your BMI and display its category.
+      </p>
+
+      <section class="calculator-card">
+        <form id="bmi-form">
+          <label for="height">Height (cm)</label>
+          <input id="height" type="number" min="50" max="250" step="0.1" placeholder="Example: 175" required>
+
+          <label for="weight">Weight (kg)</label>
+          <input id="weight" type="number" min="10" max="400" step="0.1" placeholder="Example: 70" required>
+
+          <div class="button-row">
+            <button type="submit">Calculate BMI</button>
+            <button type="reset" class="secondary-button">Reset</button>
+          </div>
+        </form>
+
+        <div id="bmi-result" class="result-box" aria-live="polite">
+          Your result will appear here.
+        </div>
+      </section>
+
+      <section class="quiz-note">
+        <h3>Question</h3>
+        <p>Which category does your BMI fall into: Underweight, Normal, Overweight, or Obese?</p>
+      </section>
+    </main>
+
+    <aside class="sidebar right-sidebar">
+      <h2>Contact Me</h2>
+      <form class="contact-form" novalidate>
+        <label for="trivia-name">Name</label>
+        <input id="trivia-name" name="name" type="text" required>
+
+        <label for="trivia-email">Email</label>
+        <input id="trivia-email" name="email" type="email" required>
+
+        <label for="trivia-message">Message</label>
+        <textarea id="trivia-message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send</button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>Created: July 2026</p>
+    <p>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      ·
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
